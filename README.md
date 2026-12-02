@@ -133,7 +133,10 @@ the same `PRNGKey`.
   `dp2_vertex_rays.py` (Einstein defect, Monge--Amp\`ere residual and
   Abreu's regularity quantity along the vertex rays; the withdrawn first version,
   whose curvature near the vertices was below the floating-point floor, is kept as
-  `dp2_vertex_rays_v1_withdrawn.log`); and
+  `dp2_vertex_rays_v1_withdrawn.log`);
+  `dp2_negative_control_lm.py` (the obstructed attempt at the regular Reeb vector
+  refitted by Levenberg--Marquardt in two orthonormalizations of the same space, and
+  the dP3 cone at displaced Reeb vectors $b=(3,\delta,0)$ as a control); and
   `experiments/dp3kt/r2b_three_cycle_periods.py` (periods over the lens-space
   three-cycles from the vertex values of the stream function, checked against
   direct quadrature and against the divisor-fixed hexagon basis).
