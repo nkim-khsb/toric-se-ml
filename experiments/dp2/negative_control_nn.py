@@ -4,7 +4,7 @@ of the GEOMETRY or of our polynomial basis?
 The polynomial negative control (negative_control.py) shows the held-out
 residual pinned at ~4e-2 at the regular Reeb b=(3,0,0), where dP2 would need a
 Kaehler-Einstein metric it cannot have, while the training residual overfits
-away from it.  The obvious referee question is whether that floor is the
+away from it.  The obvious question is whether that floor is the
 obstruction or merely the ceiling of the polynomial function class -- the paper
 itself shows (Y^{3,2}) that a 'floor' can be a basis artifact.
 

@@ -17,9 +17,9 @@ for every degree, provided the closed form is correct (Nakayama-Okazaki,
 arXiv:2603.17452, appendix B derive it for toric links that are smooth manifolds,
 at any Reeb vector; the dP2 link is smooth and b* is irregular).  Two outcomes are
 read off the same table:
-  * Delta I / J = 1  confirms the argument: a deviation of 2e-9 measures delta^2;
+  * Delta I / J = 1  confirms the argument: the deviation of the integral measures delta^2;
   * Delta I - J  is the deviation from the closed form with the leading metric error
-    removed, which can be far below 2e-9.
+    removed, which can be far below Delta I itself.
 
 PRE-REGISTERED (fixed before running):
   (Q1) Delta I / J = 1 within 5% at every degree 6..12, where |Delta I| is well above

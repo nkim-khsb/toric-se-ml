@@ -20,7 +20,7 @@ Gauge structure: adding an affine function of t to G^T is a linear function
 of y — an exact flat direction (verified for the transverse problem, same
 mechanism here; the constant is degenerate with c).  We therefore gauge-fix
 psi by subtracting the affine function interpolating psi at three fixed
-anchor points (ansatz-level fix, CLAUDE.md rule 1/4).
+anchor points (ansatz-level fix).
 
 Irregular Reeb (e.g. Y^{2,1}) needs nothing special: the moment-cone
 description does not care whether b is rational (MSY Sec. 2.5; notes §3.3).
@@ -179,7 +179,7 @@ def whiten_poly(degree: int, samples: jnp.ndarray):
     by construction, so gauge structure is untouched) — it only fixes the
     Vandermonde ill-conditioning of raw monomials on the off-center slice
     polygon, which was stalling L-BFGS (see log.md 2026-07-12: deg-12 failed
-    to beat deg-10).  CLAUDE.md rule 1: same ansatz space, better conditioned.
+    to beat deg-10).  Same ansatz space, better conditioned.
     """
     powers = _poly_powers(degree)
     A = jax.vmap(lambda s: _monomials(s, powers))(samples)  # (N, K)

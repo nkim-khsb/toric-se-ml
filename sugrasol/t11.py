@@ -9,7 +9,7 @@ Chain (all cross-checked 2026-07-11, see experiments/t11/log.md):
 
 Cone-lift data (for the Y^{p,q} rung, NOT used by the transverse problem):
   moment cone facets v_a = (1, w_a), w_a in {(0,0),(1,0),(1,1),(0,1)},
-  Reeb b = (3, 3/2, 3/2)  — TODO(verify vs MSY hep-th/0503183 before use).
+  Reeb b = (3, 3/2, 3/2)  (MSY hep-th/0503183 eq. (3.29); volume checked in tests/test_cone.py).
 """
 from __future__ import annotations
 

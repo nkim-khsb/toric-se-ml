@@ -4,7 +4,7 @@ The conifold transverse base is CP^1 x CP^1 (Kaehler-Einstein, psi=0). In our
 doubled-slice normalization (Abreu S=12 => each S^2 has Gauss curvature 3), the
 lowest torus-invariant scalar Laplacian eigenvalue is 6 in closed form
 (l=(1,0): 3*l(l+1) = 6). This fixes the tool's normalization with no free
-parameter, so it is a genuine test (CLAUDE.md rule 7) before grading dP3
+parameter, so it is a genuine test before grading dP3
 against DHHKW's lambda1 = 6.322.
 """
 import jax

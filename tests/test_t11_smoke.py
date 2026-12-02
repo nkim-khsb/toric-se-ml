@@ -1,4 +1,4 @@
-"""T^{1,1} smoke tests (CLAUDE.md §2): the gate before any real training."""
+"""T^{1,1} smoke tests: the gate before any real training."""
 import jax
 import jax.numpy as jnp
 import optax

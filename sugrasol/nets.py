@@ -1,6 +1,6 @@
 """Network ansatz psi_theta(x) for G = G_can + psi.
 
-Requirements (CLAUDE.md rules 1, 3):
+Requirements:
   - psi smooth up to the boundary (it must NOT modify the l log l boundary
     behaviour of G_can — Guillemin BC lives entirely in G_can).
   - symmetry: T^{1,1} transverse square has D4 x (P^1 swap) symmetry;

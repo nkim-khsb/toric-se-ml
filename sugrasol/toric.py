@@ -13,7 +13,7 @@ Convention (Abreu, math/0004122; Guillemin):
 General ansatz: G = G_can + psi, with psi smooth on P (boundary behaviour of
 G_can is what encodes the manifold; psi must not spoil it).
 
-NOTE (CLAUDE.md rule 6): any *normalization-sensitive* quantity (Ricci
+NOTE: any *normalization-sensitive* quantity (Ricci
 potential F, Einstein constant, Reeb slice) lives in losses.py and must be
 checked against the source paper before use. This module is normalization-safe.
 """

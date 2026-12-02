@@ -8,7 +8,7 @@ An eps-margin keeps samples away from facets where log l_a in G_can is
 singular; the boundary condition is carried by the ansatz (Guillemin),
 not by boundary collocation points. Facet neighbourhoods are measure-small;
 if facet accuracy becomes an issue, switch to importance sampling, not to
-penalty terms (CLAUDE.md rule 1).
+penalty terms.
 """
 from __future__ import annotations
 

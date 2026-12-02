@@ -163,7 +163,7 @@ def solve_asd(ch, u, Dh, Dp, n=4000, seed=5, eps=2e-2, tol=1e-12):
     silently truncates: at Dh=14 it retains 95 of 210 generators, so the SD floor
     looks like a wall.  Here the forms are L^2-orthonormalised (Cholesky of g^{-1}
     per sample -> plain Euclidean inner product) and the rank is taken by a
-    rank-revealing PIVOTED QR -- the remedy CLAUDE.md prescribes and this is its
+    rank-revealing PIVOTED QR -- the standard remedy, and this is its
     first implementation.  Restores full rank and drops the floor by 3 decades.
     """
     gens = build_generators(Dh, Dp)

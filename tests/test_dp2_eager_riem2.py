@@ -1,5 +1,4 @@
-"""Gates for experiments/dp2/eager_riem2_check.py (R. Eager, email thread
-"Re: Numerical Sasaki-Einstein metrics", 2026-09-23): the standard cone-
+"""Gates for experiments/dp2/eager_riem2_check.py: the standard cone-
 curvature identity Riem^2_L5 = Riem^2_cone|_{r=1} + 40 (n=5 Einstein link),
 checked against closed forms before it is trusted on the numerical dP2
 metric. The dP2 production number itself (vs Nakayama-Okazaki arXiv:2603.

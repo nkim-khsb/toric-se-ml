@@ -5,7 +5,7 @@ a free function.  The conifold results here are right (tau = 0 there); the
 Y^{p,q} negative conclusions are artifacts of the frozen constant. ***
 
 [R2b-holo] Harmonic (1,1) forms from a HOLOMORPHIC ansatz -- ASD and closedness
-both built in analytically (CLAUDE.md rule 1), nothing minimised.
+both built in analytically, nothing minimised.
 
 THREE POINTWISE ASD GENERATORS, in the orthonormal frame e^a = E ds, f^a = E^-T dphi
 with E = U^{1/2} (symmetric root, smooth in s), ordering (e1,f1,e2,f2) so that

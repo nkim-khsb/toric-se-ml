@@ -1,6 +1,6 @@
 """Is the dP2 network's held-out floor the geometry, or its optimizer budget?
 
-Section 5.5 of paper 1 answers the referee question "is the 4e-2 floor the
+The paper answers the question "is the 4e-2 floor the
 obstruction or the ceiling of your polynomial basis?" by escalating a network
 instead, and reporting that the floor survives.  But negative_control_nn.py
 sets maxiter and not maxfun, so every one of those runs stopped at scipy's

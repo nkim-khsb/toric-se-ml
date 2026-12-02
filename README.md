@@ -12,7 +12,7 @@ every number in the paper.
 
 The method learns the symplectic potential of a toric Ricci-flat Kähler cone
 from the Monge--Ampère equation. It is validated against closed forms
-($T^{1,1}$, $Y^{p,q}$), against an independent numerical reference (the DHHKW
+($T^{1,1}$, $Y^{p,q}$, and the cohomogeneity-two $L^{1,5,2}$), against an independent numerical reference (the DHHKW
 Kähler--Einstein metric on the cone over the third del Pezzo surface), and
 against a non-existence theorem (the obstructed Kähler--Einstein equation at
 the regular Reeb vector of the second del Pezzo cone).
@@ -64,7 +64,7 @@ the regular Reeb vector of the second del Pezzo cone).
   `experiments/dp2/dp2_release_data.py` regenerates all three files and provides
   the loaders `load_dp2_metric()` and `load_dp2_forms()`.
 
-The metric of the submitted version, at the Reeb vector obtained by numerical
+The metric of the first arXiv version, at the Reeb vector obtained by numerical
 volume minimization, is refitted in about a minute by
 `experiments/dp2/harmonic_forms_dp2.py`, which gates on reproducing the held-out
 residual $6.0\times10^{-14}$ at degree 14 before reporting anything downstream.
@@ -174,5 +174,7 @@ docstrings referring to it.
 
 ## Citation
 
-If you use this code, please cite the paper, arXiv:2609.25857. The code is
-released under the MIT License (see `LICENSE`).
+If you use this code, please cite the paper, arXiv:2609.25857. Releases are archived on
+Zenodo: all versions under doi:10.5281/zenodo.24743653, and the version for the revised
+paper as release v2.0, doi:10.5281/zenodo.24743654. The code is released under the MIT
+License (see `LICENSE`).

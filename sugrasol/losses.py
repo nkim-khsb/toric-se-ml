@@ -1,6 +1,6 @@
 """Toric Kaehler-Einstein Monge-Ampere residual, symplectic side.
 
-Source (verified 2026-07-11 against the paper text — CLAUDE.md rule 6):
+Source (verified 2026-07-11 against the paper text):
 DHHKW, hep-th/0703057:
 
   complex side, eq. (3.24):   ln det F_ij = -2 L f + gamma . u - c

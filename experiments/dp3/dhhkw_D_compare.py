@@ -9,7 +9,7 @@ from the Einstein condition,
 
 (hep-th/0703057; their flow (4.1) fixes the normalization Ric = g, so their
 scalar curvature is S = 4).  Comparing orders of magnitude between different
-functionals is exactly what a referee kills, so here we compute THEIR D on OUR
+functionals is not a comparison, so here we compute THEIR D on OUR
 learned metrics and compare like with like.
 
 Normalization (one place, rule 6).  Our doubled-slice convention has Ric = 3g

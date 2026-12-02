@@ -165,5 +165,5 @@ v1 = [table[(m, b, n)][0] for m in fits for b in (14, 16, 20) for n in NGLS]
 v2 = [table[(m, b, n)][1] for m in fits for b in (14, 16, 20) for n in NGLS]
 print(f"    across BOTH metrics: lambda1 = {np.mean(v1):.6f} +- {np.ptp(v1):.1e}, "
       f"lambda2 = {np.mean(v2):.5f} +- {np.ptp(v2):.1e}")
-print("  success criterion (plan-referee-numbers.md §2): lambda2 stable to "
+print("  success criterion: lambda2 stable to "
       "~1e-3 in all three directions -> keep the 'corrected lambda2' claim.")

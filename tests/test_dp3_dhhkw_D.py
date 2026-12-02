@@ -5,7 +5,7 @@ D = sqrt(1/4 (R_mn - g_mn)(R^mn - g^mn))  is DHHKW's eq. (5.4)
 doubled-slice Ric = 3g, and Ric(c g) = Ric(g), so D applies verbatim to 3g.
 The paper quotes D to compare like with like against their eighteenth-order
 expansion (~1e-3 at the hexagon vertex); these tests pin the convention with a
-closed form and lock the quoted numbers (CLAUDE.md rules 2, 7).
+closed form and lock the quoted numbers.
 
 Production numbers and the pre-registered verdict: experiments/dp3/dhhkw_D_compare.py.
 """
