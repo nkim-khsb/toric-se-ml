@@ -140,6 +140,13 @@ the same `PRNGKey`.
   `experiments/dp3kt/r2b_three_cycle_periods.py` (periods over the lens-space
   three-cycles from the vertex values of the stream function, checked against
   direct quadrature and against the divisor-fixed hexagon basis).
+- $L^{1,5,2}$, a cohomogeneity-two closed form: `experiments/lpqr/lpqr_closed_form_check.py`
+  derives the toric data from the regularity conditions of Cvetič, Lü, Page and Pope,
+  checks the Reeb vector, volume and facet R-charges against volume minimization and the
+  $a$-maximization of Butti, Forcella and Zaffaroni, and compares the fitted metric pointwise
+  with the closed form on the whole link; `lpqr_convergence_diagnosis.py` fits the same
+  polynomial space directly to the exact correction and locates the degeneration curve of
+  the closed form outside the polygon, which sets the convergence rate.
 - Harmonic $(1,1)$-forms: `experiments/dp3kt/r2b_stream_wachspress.py` is the
   production calculation in the admissible space, on all four polygons;
   `r2b_stream_admissible.py` is the diagnosis of the earlier polynomial space

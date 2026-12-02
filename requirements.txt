@@ -1,5 +1,7 @@
 jax>=0.4.30
 optax
 numpy
+scipy
+mpmath
 pytest
 matplotlib

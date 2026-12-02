@@ -1,0 +1,21 @@
+==========================================================================================
+L^{1,5,2}: best polynomial approximation of the exact correction psi (slice Hessian)
+==========================================================================================
+  rms of Hess psi_exact on the test grid: 1.966e+00
+
+(D1)  deg  basis |   rel. rms error, test
+        4     12 |              2.479e-01
+        6     25 |              8.546e-02
+        8     42 |              3.166e-02
+       10     63 |              1.175e-02
+       12     88 |              4.421e-03
+       14    117 |              1.683e-03
+       16    150 |              6.457e-04
+       18    187 |              2.499e-04
+       20    228 |              9.729e-05
+       22    273 |              3.809e-05
+
+(D2) error ratio per two degrees: 2.90  2.70  2.69  2.66  2.63  2.61  2.58  2.57  2.55
+
+(D3) real degeneration curve xi = eta (rho^2 = 0): distance to the polygon 7.0869e-02, polygon diameter 1.4742e+00, ratio 0.048
+     xi range [0, alpha - beta] = [0, 0.1770],  eta range [alpha - x2, alpha - x1] = [0.3589, 0.9419]

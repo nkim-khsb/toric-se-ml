@@ -1,0 +1,33 @@
+====================================================================================================
+L^{1,5,2} (s = 4): learned potential vs the closed-form CLPP metric
+====================================================================================================
+
+(L0) CLPP parameters (alpha = 1): beta = 0.822975379151694, x1 = 0.058072249550797, x2 = 0.641127550159900, mu = 0.041840096690327
+        l1 = [-1.159519239506  1.231006559636  1.247551158882]   (d_tau, d_phi, d_psi)
+        l2 = [ 0.231903847901 -0.646201311927 -1.049510231776]   (d_tau, d_phi, d_psi)
+      dphi = [0. 1. 0.]   (d_tau, d_phi, d_psi)
+      dpsi = [0. 0. 1.]   (d_tau, d_phi, d_psi)
+     CLPP relation p l1 + q l2 + r dphi + s dpsi = 1.8e-15
+     inward normals (lattice basis l2, dphi, dpsi), order ['l1', 'dphi', 'l2', 'dpsi']:
+     [[5, 2, 4], [0, 1, 0], [-1, 0, 0], [0, 0, 1]], orientation signs {'l1': -1, 'dphi': 1, 'l2': -1, 'dpsi': 1}
+     linear relation among them: [-1, 2, -5, 4]
+     CY-gauge U = [[-1, 1, 1], [1, -1, 0], [-1, 0, 1]]; normals v_a = [[1, 3, -1], [1, -1, 0], [1, -1, 1], [1, 0, 1]]
+     Reeb vector d_tau in CY gauge: b = [3.000000000000002 1.525626639121607 0.213494654032202]
+
+(L1) volume minimization: b_min = [3.                1.525626639121606 0.2134946540322  ], |b_min - b| = 1.8e-15
+     vol(Y) = 5.724796698244  (CLPP formula 5.724796698244, rel 2.0e-15; BFZ 5.7248)
+     a = pi^3 / (4 vol) = 1.35403396  (BFZ 1.35403)
+     facet R-charges [0.63221599 0.59323826 0.48822048 0.28632528], sum 2.000000000000; BFZ [0.632216, 0.593238, 0.48822, 0.286325]
+     |R - R_BFZ| = [2.76e-07 4.80e-07 2.58e-07 1.35e-08]  (half a printed digit: [5.e-07 5.e-06 5.e-07 5.e-07])
+
+(L2) grid 576 points: max |<b,y> - 1/2| = 3.3e-16, min facet function 1.591e-06
+     psi = 0 (Guillemin) control: relative metric error rms 1.265e-01, max 2.222e-01
+
+(L3)  deg params |      train   held-out  iters |  rms rel err  max rel err   exit
+        8     42 |  8.827e-07  1.307e-06    760 |    2.623e-03    1.057e-02   CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH
+       10     63 |  8.817e-08  1.409e-07   1175 |    1.118e-03    4.850e-03   CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH
+       12     88 |  9.644e-09  1.616e-08   1088 |    4.975e-04    2.251e-03   CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH
+       14    117 |  1.090e-09  1.824e-09   1981 |    2.370e-04    1.070e-03   CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH
+       16    150 |  1.243e-10  2.202e-10   3619 |    1.028e-04    5.194e-04   CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH
+
+FAILURES: ['(G3) {8: np.float64(0.0026234149932462475), 10: np.float64(0.0011177608567345275), 12: np.float64(0.0004975402226564283), 14: np.float64(0.00023699708070988595), 16: np.float64(0.00010276692749370938)}']   (219 s)
