@@ -4,8 +4,8 @@
 
 the closed form in the toric data (Eager-Gary-Roberts arXiv:1011.5231; toric form
 Arabi Ardehali-Liu-Szepietowski arXiv:1502.07737), which Nakayama-Okazaki rederive
-from the residue of a supersymmetric zeta function and, in their appendix B, derive
-for toric links that are smooth manifolds at any Reeb vector.  The dP2 link is a
+from the residue of a supersymmetric zeta function and, in their appendix B, support
+with an outlined argument for toric links that are smooth manifolds at any Reeb vector.  The dP2 link is a
 smooth manifold and its Reeb vector b* is irregular; no closed-form metric is known
 there, so the numerical SE metric gives an independent check on an explicit metric.
 

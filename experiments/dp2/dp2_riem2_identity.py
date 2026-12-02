@@ -14,8 +14,8 @@ NO fitted constant
              =   J  :=  int_Y ( 4 |Ric_cone|^2 - R_cone^2 ) dvol_Y        (r = 1)
 
 for every degree, provided the closed form is correct (Nakayama-Okazaki,
-arXiv:2603.17452, appendix B derive it for toric links that are smooth manifolds,
-at any Reeb vector; the dP2 link is smooth and b* is irregular).  Two outcomes are
+arXiv:2603.17452, appendix B outline an argument for toric links that are smooth
+manifolds, at any Reeb vector; the dP2 link is smooth and b* is irregular).  Two outcomes are
 read off the same table:
   * Delta I / J = 1  confirms the argument: the deviation of the integral measures delta^2;
   * Delta I - J  is the deviation from the closed form with the leading metric error
