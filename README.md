@@ -48,12 +48,26 @@ the regular Reeb vector of the second del Pezzo cone).
 - `tests/` -- closed-form and consistency tests for the modules above,
   including regression tests that pin the paper's headline numbers
   (`test_invariant_basis.py`, `test_dp3_dhhkw_D.py`, `test_curvature_anchors.py`,
-  `test_review_20260911.py`, `test_dp3_bhhpw.py`, `test_dp2_eager_riem2.py`).
+  `test_review_20260911.py`, `test_dp3_bhhpw.py`, `test_dp2_eager_riem2.py`,
+  `test_dp2_release_data.py`).
+- `experiments/dp2/dp2_se_deg14_bstar.npz` -- the degree-14 $\mathrm{dP}_2$
+  Sasaki--Einstein potential at the closed-form Reeb vector
+  $b^\ast=(3,0,3(19-3\sqrt{33})/16)$ (117 parameters, held-out mean-squared
+  residual $5.4\times10^{-14}$), and
+  `experiments/dp2/dp2_forms_integral_basis.{npz,json}` -- the two primitive
+  harmonic basic $(1,1)$-forms $\hat\theta_1,\hat\theta_2$ on that link whose
+  periods over the lens-space three-cycles are integers in units of $(2\pi)^2$:
+  coefficients in the Wachspress space of degree 16, vertex values of the stream
+  functions, the period table, self-dual energies and $L^2$ norms. The basis is
+  fixed by the lattice involution of the pentagon: $\hat\theta_1$ is the primitive
+  even class and $\hat\theta_1+2\hat\theta_2$ the primitive odd one.
+  `experiments/dp2/dp2_release_data.py` regenerates all three files and provides
+  the loaders `load_dp2_metric()` and `load_dp2_forms()`.
 
-The $\mathrm{dP}_2$ Sasaki--Einstein potential is not shipped as a file: it is
-refitted in about a minute by `experiments/dp2/harmonic_forms_dp2.py`, which
-gates on reproducing the paper's held-out residual $6.0\times10^{-14}$ at
-degree 14 before reporting anything downstream.
+The metric of the submitted version, at the Reeb vector obtained by numerical
+volume minimization, is refitted in about a minute by
+`experiments/dp2/harmonic_forms_dp2.py`, which gates on reproducing the held-out
+residual $6.0\times10^{-14}$ at degree 14 before reporting anything downstream.
 
 ## Setup
 
@@ -109,6 +123,20 @@ the same `PRNGKey`.
   refitted metric (after reproducing the ladder gate) and compares it with the
   closed form conjectured from the dual field theory, after reproducing the
   known values for $T^{1,1}$ and $Y^{2,1}$.
+- Further checks of the $\mathrm{dP}_2$ metric and forms (each script lists its
+  gates, fixed before running, and its log records the outcome, failures included):
+  `experiments/dp2/dp2_metric_sensitivity.py` (fits of degree 6--16: the curvature
+  integral, the charged ground states $\lambda(\lambda+4)$, and the forms at fixed
+  class on metrics of degree 12--16); `dp2_riem2_identity.py` (the
+  deviation of $\int_Y|\mathrm{Riem}|^2$ from the closed form equals
+  $\int_Y(4|\mathrm{Ric}_C|^2-R_C^2)$, and the remainder is below $10^{-11}$);
+  `dp2_vertex_rays.py` (Einstein defect, Monge--Amp\`ere residual and
+  Abreu's regularity quantity along the vertex rays; the withdrawn first version,
+  whose curvature near the vertices was below the floating-point floor, is kept as
+  `dp2_vertex_rays_v1_withdrawn.log`); and
+  `experiments/dp3kt/r2b_three_cycle_periods.py` (periods over the lens-space
+  three-cycles from the vertex values of the stream function, checked against
+  direct quadrature and against the divisor-fixed hexagon basis).
 - Harmonic $(1,1)$-forms: `experiments/dp3kt/r2b_stream_wachspress.py` is the
   production calculation in the admissible space, on all four polygons;
   `r2b_stream_admissible.py` is the diagnosis of the earlier polynomial space

@@ -1,0 +1,12 @@
+== dP2 release data ==
+  metric: degree 14, 117 parameters, train 3.252e-14, held-out 5.438e-14
+  forms: kernel energies 1.39e-10 5.72e-10; class fit 5.1e-16
+  periods over the primitive cycles (units (2 pi)^2):
+     L02  : [ 1. -2.]
+     L03/2: [ 1. -0.]
+     L13  : [0. 2.]
+     L14/2: [-1.  1.]
+     L24  : [-1. -1.]
+  max distance from integers 8.9e-16
+  SD energies 1.387e-10 5.158e-10; L2 norms 4.7728872866e+01 9.0188740565e+01
+  wrote dp2_se_deg14_bstar.npz, dp2_forms_integral_basis.npz, dp2_forms_integral_basis.json

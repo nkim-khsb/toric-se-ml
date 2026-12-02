@@ -1,0 +1,57 @@
+  hexagon energies  1.17e-09  1.17e-09  5.56e-09  5.00e-01
+  primitivity  max|sum_a P_a|/max|P| = 1.5e-16
+  regularity R_a max/|P|max = 2.4e-16   (identity in this space)
+  root fit residual 3.97e-16;  Gram of the representatives:
+  [[-2.  1.  0.]
+   [ 1. -2.  0.]
+   [ 0.  0. -2.]]
+  vertex values chi(V_a) of the three representatives:
+  [[ 0.0556  0.0556 -0.1111  0.0556  0.0556 -0.1111]
+   [ 0.0556 -0.1111  0.0556  0.0556 -0.1111  0.0556]
+   [-0.0556  0.0556 -0.0556  0.0556 -0.0556  0.0556]]
+
+=== dP3 hexagon (root representatives): d = 6, 9 non-adjacent pairs ===
+  (T0) affine chi: max|Q| / max|w| = 0.0e+00
+  (T1) direct quadrature vs vertex formula: max rel. diff 2.3e-14
+  (T2) path independence (other endpoints, bent path): max rel. diff 3.3e-14
+  (T4) integer relations among the 9 cycles: rank 6 (expected 6)
+       {'L02': 0, 'L03': 1, 'L04': 0, 'L13': 0, 'L14': 0, 'L15': 1, 'L24': 1, 'L25': 0, 'L35': 0}  residual 1.2e-16
+       {'L02': 0, 'L03': 1, 'L04': 0, 'L13': 0, 'L14': 1, 'L15': 0, 'L24': 0, 'L25': 1, 'L35': 0}  residual 5.8e-17
+       {'L02': 0, 'L03': 0, 'L04': -1, 'L13': -1, 'L14': 0, 'L15': 0, 'L24': 0, 'L25': -1, 'L35': 0}  residual 1.2e-16
+       {'L02': 1, 'L03': 0, 'L04': 0, 'L13': 0, 'L14': 1, 'L15': 0, 'L24': 0, 'L25': 0, 'L35': 1}  residual 1.2e-16
+       {'L02': 0, 'L03': 0, 'L04': 1, 'L13': -1, 'L14': 0, 'L15': 1, 'L24': -1, 'L25': 0, 'L35': 0}  residual 2.3e-16
+       {'L02': 1, 'L03': 0, 'L04': 0, 'L13': 0, 'L14': 0, 'L15': 1, 'L24': -1, 'L25': 0, 'L35': -1}  residual 1.2e-16
+  (T3) 3-cycle periods / (2 pi)^2 of the three root forms, in units of 0.3333333333:
+       [[-0.  2.  1.  1.  0. -1. -1. -2. -0.]
+        [ 1.  0. -1. -1. -2. -0.  0.  2.  1.]
+        [-1. -0. -1.  1.  0.  1. -1.  0.  1.]]
+       max distance from an integer 1.3e-15  (root fit residual 4.0e-16)
+
+--- refitting the dP2 SE potential at b* ---
+  b* = (np.float64(3.0), np.float64(-0.0), np.float64(0.331184))   vol = 0.251420 pi^3
+  SE fit, degree 14 (117 params): train 3.218e-14  held-out 6.041e-14   (paper: 6.04e-14)
+
+=== dP2 pentagon at b* (kernel forms): d = 5, 5 non-adjacent pairs ===
+  (T0) affine chi: max|Q| / max|w| = 2.0e-16
+  (T1) direct quadrature vs vertex formula: max rel. diff 1.3e-14
+  (T2) path independence (other endpoints, bent path): max rel. diff 1.7e-14
+  (T4) integer relations among the 5 cycles: rank 3 (expected 3)
+       {'L02': 0, 'L03': 1, 'L13': -1, 'L14': 1, 'L24': 0}  residual 1.5e-16
+       {'L02': -2, 'L03': 0, 'L13': -1, 'L14': -1, 'L24': 0}  residual 1.5e-16
+       {'L02': 0, 'L03': -1, 'L13': -1, 'L14': 0, 'L24': -2}  residual 1.5e-16
+
+  Z-basis of H_3 (as combinations of the cycles) and its period functionals:
+     {'L02': 1, 'L03': 0, 'L13': 1, 'L14': 0, 'L24': 0}   w = [ 1.51066771 -0.32062066]
+     {'L02': -1, 'L03': 0, 'L13': 0, 'L14': -1, 'L24': 1}   w = [-0.91545433 -1.10438305]
+  integral flux basis: classes (vertex values mod affine) with periods (2pi)^2 delta_ik:
+     theta_hat_1: vertex values [ 0.398544 -0.236365 -0.236365  0.398544 -0.324359]
+     theta_hat_2: vertex values [ 0.440793 -0.547898  0.311533 -0.042248 -0.16218 ]
+  periods of all five cycles in this basis:
+     L02: [1. 2.]
+     L03: [ 2. -0.]
+     L13: [ 0. -2.]
+     L14: [-2. -2.]
+     L24: [-1.  1.]
+  max distance from integers 6.8e-16
+
+FAILURES: none
