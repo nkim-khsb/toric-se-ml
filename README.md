@@ -176,5 +176,5 @@ docstrings referring to it.
 
 If you use this code, please cite the paper, arXiv:2609.25857. Releases are archived on
 Zenodo: all versions under doi:10.5281/zenodo.24743653, and the version for the revised
-paper as release v2.0, doi:10.5281/zenodo.24743654. The code is released under the MIT
+paper as release v2.1, doi:10.5281/zenodo.24744514. The code is released under the MIT
 License (see `LICENSE`).
