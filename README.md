@@ -121,8 +121,10 @@ the same `PRNGKey`.
   excess), `abreu_grid_bstar.py`, `fig_negative.py`; `eager_riem2_check.py`
   evaluates the integrated Riemann-squared curvature of the link on the
   refitted metric (after reproducing the ladder gate) and compares it with the
-  closed form conjectured from the dual field theory, after reproducing the
-  known values for $T^{1,1}$ and $Y^{2,1}$.
+  closed form in the toric data (proposed from the dual field theory and derived
+  for toric links that are smooth manifolds, at any Reeb vector, in appendix B of
+  Nakayama--Okazaki, arXiv:2603.17452), after reproducing the known values for
+  $T^{1,1}$ and $Y^{2,1}$.
 - Further checks of the $\mathrm{dP}_2$ metric and forms (each script lists its
   gates, fixed before running, and its log records the outcome, failures included):
   `experiments/dp2/dp2_metric_sensitivity.py` (fits of degree 6--16: the curvature

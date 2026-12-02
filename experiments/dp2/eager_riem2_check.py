@@ -1,13 +1,13 @@
-"""Check against R. Eager (email thread "Re: Numerical Sasaki-Einstein
-metrics", 2026-09-23) / Nakayama-Okazaki arXiv:2603.17452 eq. (9.41):
+"""Check against Nakayama-Okazaki arXiv:2603.17452 eq. (9.41):
 
     int_{Y_dP2} Riem^2 = 4(2551 + 295 sqrt(33))/243 pi^3 = 2166.94...
 
-which the paper derives from a new conjecture (residue of a supersymmetric
-zeta function) and notes is untested outside the toric/regular examples they
-can access in closed form.  Our numerical (irregular-Reeb) dP2 SE metric is
-an independent check: it is a genuine PDE solution, not toric-combinatorial
-data, so it tests their formula in exactly the case they could not close.
+the closed form in the toric data (Eager-Gary-Roberts arXiv:1011.5231; toric form
+Arabi Ardehali-Liu-Szepietowski arXiv:1502.07737), which Nakayama-Okazaki rederive
+from the residue of a supersymmetric zeta function and, in their appendix B, derive
+for toric links that are smooth manifolds at any Reeb vector.  The dP2 link is a
+smooth manifold and its Reeb vector b* is irregular; no closed-form metric is known
+there, so the numerical SE metric gives an independent check on an explicit metric.
 
 METHOD.  Standard metric-cone curvature identity for the CY cone C(L) =
 dr^2 + r^2 g_L over an Einstein link (Ric_L = 4 g_L, n = 5 real dims,
