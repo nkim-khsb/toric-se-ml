@@ -132,6 +132,9 @@ the same `PRNGKey`.
   class on metrics of degree 12--16); `dp2_riem2_identity.py` (the
   deviation of $\int_Y|\mathrm{Riem}|^2$ from the closed form equals
   $\int_Y(4|\mathrm{Ric}_C|^2-R_C^2)$, and the remainder is below $10^{-11}$);
+  `dp2_killing_potentials.py` (the level $E=12$ spanned by the torus Killing
+  potentials, exact only on the Einstein metric, on fits of degree 6--14 and on the
+  Guillemin metric as a control);
   `dp2_vertex_rays.py` (Einstein defect, Monge--Amp\`ere residual and
   Abreu's regularity quantity along the vertex rays; the withdrawn first version,
   whose curvature near the vertices was below the floating-point floor, is kept as
